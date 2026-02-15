@@ -1,0 +1,1 @@
+# Tech Monopoly Analysis\n\nTech Monopoly Analysis - Evidence-based systemic critique.\n\nKeywords: tech, monopoly, analysis\n\nView full investigation: https://ai-labor-truth.manus.space
